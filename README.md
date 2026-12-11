@@ -28,4 +28,5 @@ Merci de mentionner le projet si vous l'utilisez dans vos propres créations.
 
 ## ♥️ Supporter le projet
 - Vous pouvez aussi supporter le projet avec ko-fi
-- [![Supporter sur Ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/altening)
+- [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B111XYRL)
+  
